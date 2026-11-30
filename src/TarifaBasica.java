@@ -10,7 +10,7 @@ public class TarifaBasica extends Tarifa {
 
         double precio = meses * getPrecioMes();
 
-        if (meses >= 12 {
+        if (meses >= 12) {
 
             precio = precio * 0.9;
 
